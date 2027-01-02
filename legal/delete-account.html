@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>짠순이놀이터 계정 삭제 안내</title>
+<meta name="description" content="짠순이놀이터(com.zzansuni.playground) 계정과 데이터를 삭제하는 방법을 안내합니다. 앱 안에서 1분이면 탈퇴하거나, 이메일로 요청하시면 7일 이내에 처리해 드립니다.">
+<meta name="theme-color" content="#b3244c">
+<meta name="robots" content="index,follow">
+<style>
+  :root{
+    --pink:#b3244c;
+    --pink-soft:#fbe9ee;
+    --pink-line:#f0c9d5;
+    --gold:#8a5a00;
+    --gold-soft:#fff6dc;
+    --ink:#2a1e22;
+    --ink-2:#4d3d43;
+    --muted:#705d63;
+    --bg:#fff8f4;
+    --card:#ffffff;
+    --line:#efdfe4;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px; line-height:1.68; letter-spacing:-.01em;
+  }
+  a{color:var(--pink); text-underline-offset:2px}
+  .wrap{max-width:680px; margin:0 auto; padding:0 18px 48px}
+  .topbar{background:linear-gradient(135deg,#b3244c 0%,#7d1a37 100%); color:#fff; padding:26px 18px 30px}
+  .topbar-inner{max-width:644px; margin:0 auto}
+  .brand{display:inline-flex; align-items:center; gap:8px; font-weight:800; font-size:15px; letter-spacing:.01em; opacity:.95}
+  .brand .dot{width:10px; height:10px; border-radius:50%; background:#ffd54a; display:inline-block}
+  h1{margin:12px 0 8px; font-size:27px; line-height:1.3; font-weight:800; letter-spacing:-.02em}
+  .lead{margin:0; font-size:15.5px; color:#fde3ea}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px}
+  .chip{background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.32); color:#fff; font-size:13px; font-weight:700; padding:5px 11px; border-radius:999px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px 20px; margin-top:16px; box-shadow:0 1px 0 rgba(42,30,34,.03)}
+  .card.first{margin-top:22px}
+  h2{display:flex; align-items:center; gap:10px; margin:0 0 12px; font-size:19.5px; line-height:1.35; font-weight:800; letter-spacing:-.02em}
+  h2 .no{flex:0 0 auto; width:28px; height:28px; border-radius:9px; background:var(--pink); color:#fff; font-size:15px; font-weight:800; display:inline-flex; align-items:center; justify-content:center}
+  p{margin:0 0 10px}
+  p:last-child{margin-bottom:0}
+  .sub{color:var(--ink-2); font-size:15px}
+  .muted{color:var(--muted); font-size:13.5px}
+  ol.steps{list-style:none; margin:12px 0 4px; padding:0; counter-reset:step}
+  ol.steps li{position:relative; counter-increment:step; padding:0 0 14px 42px; margin:0}
+  ol.steps li:last-child{padding-bottom:0}
+  ol.steps li::before{
+    content:counter(step); position:absolute; left:0; top:1px; width:28px; height:28px; border-radius:50%;
+    background:var(--pink-soft); color:var(--pink); border:1px solid var(--pink-line);
+    font-weight:800; font-size:14px; display:flex; align-items:center; justify-content:center;
+  }
+  ol.steps li::after{
+    content:""; position:absolute; left:13.5px; top:31px; bottom:1px; width:1.5px; background:var(--pink-line);
+  }
+  ol.steps li:last-child::after{display:none}
+  ol.steps b{font-weight:800}
+  .pill{display:inline-block; background:var(--pink-soft); color:var(--pink); border:1px solid var(--pink-line); border-radius:999px; padding:1px 9px; font-size:13px; font-weight:800; white-space:nowrap}
+  .warn{background:var(--gold-soft); border:1px solid #eed48a; border-radius:14px; padding:14px 16px; margin-top:14px}
+  .warn .warn-t{font-weight:800; color:#6f4700; margin:0 0 4px; font-size:15px}
+  .warn p{margin:0; font-size:14.5px; color:#5d4211}
+  .emailbox{background:#fbf6f7; border:1px dashed #d8b9c2; border-radius:14px; padding:16px; margin-top:14px; text-align:center}
+  .email{display:inline-block; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace; font-size:16.5px; font-weight:700; color:var(--ink); word-break:break-all}
+  .btnrow{display:flex; flex-direction:column; gap:10px; margin-top:14px}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%;
+    padding:15px 16px; border-radius:14px; font-size:16.5px; font-weight:800; line-height:1.3;
+    text-decoration:none; cursor:pointer; border:1.5px solid transparent; letter-spacing:-.01em;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn-primary{background:var(--pink); color:#fff; border-color:var(--pink)}
+  .btn-primary:hover{background:#9a1e40}
+  .btn-primary:active{background:#821833}
+  .btn-ghost{background:#fff; color:var(--pink); border-color:var(--pink-line)}
+  .btn-ghost:hover{background:var(--pink-soft)}
+  .btn:focus-visible, a:focus-visible, summary:focus-visible{outline:3px solid #ffbf47; outline-offset:2px}
+  .status{margin:8px 0 0; min-height:1.4em; text-align:center; font-size:13.5px; color:var(--pink); font-weight:700}
+  ul.list{list-style:none; margin:8px 0 0; padding:0}
+  ul.list li{position:relative; padding:8px 0 8px 26px; border-bottom:1px solid #f4eaed; font-size:15px; color:var(--ink-2)}
+  ul.list li:last-child{border-bottom:0}
+  ul.list li::before{content:""; position:absolute; left:4px; top:16px; width:7px; height:7px; border-radius:50%; background:var(--pink)}
+  ul.list li b{color:var(--ink); font-weight:800}
+  ul.del li::before{background:#b3244c}
+  table.keep{width:100%; border-collapse:collapse; margin-top:10px; font-size:14.5px}
+  table.keep caption{caption-side:top; text-align:left; font-size:13.5px; color:var(--muted); padding-bottom:6px}
+  table.keep th, table.keep td{padding:10px 8px; border-bottom:1px solid #f0e4e8; text-align:left; vertical-align:top}
+  table.keep th{background:#fcf7f8; font-weight:800; color:var(--ink); font-size:13.5px; white-space:nowrap}
+  table.keep td:last-child{white-space:nowrap; font-weight:800; color:var(--pink)}
+  table.keep tr:last-child td{border-bottom:0}
+  .stats{background:#f2f7ff; border:1px solid #c9dcf5; border-radius:14px; padding:14px 16px; margin-top:14px}
+  .stats .stats-t{font-weight:800; color:#1e4b85; margin:0 0 4px}
+  .stats p{font-size:14.5px; color:#2b4462}
+  .deadline{display:flex; align-items:center; gap:14px; margin-top:2px}
+  .deadline .big{flex:0 0 auto; width:72px; height:72px; border-radius:18px; background:var(--pink-soft); border:1px solid var(--pink-line); color:var(--pink); display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.15}
+  .deadline .big strong{font-size:24px; font-weight:900}
+  .deadline .big span{font-size:11.5px; font-weight:800}
+  .deadline p{margin:0; font-size:15px; color:var(--ink-2)}
+  .note{margin-top:12px; padding:12px 14px; background:#faf5f6; border-radius:12px; font-size:13.5px; color:var(--muted)}
+  footer{margin-top:26px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); line-height:1.75}
+  footer dl{display:grid; grid-template-columns:auto 1fr; gap:2px 10px; margin:0 0 8px}
+  footer dt{font-weight:800; color:var(--ink-2)}
+  footer dd{margin:0}
+  @media (min-width:560px){
+    .btnrow{flex-direction:row}
+    .btn{flex:1 1 0; width:auto}
+    h1{font-size:31px}
+  }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+  .nav{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .nav a{
+    display:inline-block; padding:6px 12px; border-radius:999px; font-size:13.5px; font-weight:700;
+    color:#fff; text-decoration:none; background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.30); line-height:1.35;
+  }
+  .nav a:hover{background:rgba(255,255,255,.22)}
+  .nav a[aria-current="page"]{background:#fff; color:var(--pink); border-color:#fff}
+  .nav a:focus-visible{outline:3px solid #ffbf47; outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <span class="brand"><span class="dot" aria-hidden="true"></span>짠순이놀이터</span>
+    <nav class="nav" aria-label="법무 문서">
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="delete-account.html" aria-current="page">계정 삭제 요청</a>
+    </nav>
+    <h1>계정 삭제(회원 탈퇴) 안내</h1>
+    <p class="lead">짠순이놀이터 계정과 여기에 연결된 데이터를 삭제하는 방법을 안내해 드립니다. 앱을 지우셨거나 앱에 들어가기 어려워도 아래 방법으로 요청하실 수 있습니다.</p>
+    <div class="chips" aria-label="핵심 안내">
+      <span class="chip">앱에서 1분이면 탈퇴</span>
+      <span class="chip">이메일 요청 가능</span>
+      <span class="chip">7일 이내 처리</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="card first" aria-labelledby="s1">
+    <h2 id="s1"><span class="no">1</span>앱에서 바로 탈퇴하기</h2>
+    <p class="sub">앱을 쓰실 수 있다면 이 방법이 가장 빠릅니다.</p>
+    <ol class="steps">
+      <li><b>짠순이놀이터 앱</b>을 열고, 화면 맨 아래의 <b>[내정보]</b> 탭을 누릅니다.</li>
+      <li><b>[내정보]</b> 화면 맨 아래의 <b>[회원 탈퇴]</b>를 누릅니다.</li>
+      <li>안내 내용을 확인한 뒤 <b>[탈퇴하기]</b>를 누르면 탈퇴 요청이 접수됩니다.</li>
+    </ol>
+    <div class="warn" role="note">
+      <p class="warn-t">탈퇴 전에 꼭 확인해 주세요</p>
+      <p>탈퇴하면 계정에 남아 있는 <b>꿀은 함께 사라지며 되돌릴 수 없습니다.</b> 교환할 꿀이 있다면 탈퇴하기 전에 먼저 교환해 주세요.</p>
+    </div>
+    <p class="note">[내정보] 화면에 <b>[회원 탈퇴]</b> 메뉴가 보이지 않거나 앱에 들어갈 수 없다면, 아래 2번 <b>이메일로 탈퇴 요청</b>을 이용해 주세요.</p>
+  </section>
+
+  <section class="card" aria-labelledby="s2">
+    <h2 id="s2"><span class="no">2</span>이메일로 탈퇴 요청하기</h2>
+    <p class="sub">앱을 지우셨거나 앱에 들어가기 어려운 경우에도 이메일 한 통이면 요청하실 수 있습니다. 아래 버튼을 누르면 <b>받는 사람</b>과 <b>제목</b>, <b>보낼 내용</b>이 미리 채워진 메일이 열립니다.</p>
+
+    <div class="emailbox">
+      <span class="muted">받는 사람</span><br>
+      <span class="email" id="emailText">don13681368@gmail.com</span>
+    </div>
+
+    <div class="btnrow">
+      <a class="btn btn-primary" href="mailto:don13681368@gmail.com?subject=%5B%EC%A7%A0%EC%88%9C%EC%9D%B4%EB%86%80%EC%9D%B4%ED%84%B0%5D%20%ED%9A%8C%EC%9B%90%20%ED%83%88%ED%87%B4%20%EC%9A%94%EC%B2%AD&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EC%A7%A0%EC%88%9C%EC%9D%B4%EB%86%80%EC%9D%B4%ED%84%B0%20%ED%9A%8C%EC%9B%90%20%ED%83%88%ED%87%B4%EB%A5%BC%20%EC%9A%94%EC%B2%AD%ED%95%A9%EB%8B%88%EB%8B%A4.%0D%0A%0D%0A-%20%EA%B0%80%EC%9E%85%ED%95%9C%20%EC%B9%B4%EC%B9%B4%EC%98%A4%20%EA%B3%84%EC%A0%95%28%EC%9D%B4%EB%A9%94%EC%9D%BC%20%EB%98%90%EB%8A%94%20%EB%8B%89%EB%84%A4%EC%9E%84%29%3A%20%0D%0A-%20%ED%83%88%ED%87%B4%20%EC%82%AC%EC%9C%A0%28%EC%84%A0%ED%83%9D%29%3A%20%0D%0A%0D%0A%EB%82%A8%EC%9D%80%20%EA%BF%80%EC%9D%B4%20%ED%83%88%ED%87%B4%EC%99%80%20%ED%95%A8%EA%BB%98%20%EC%82%AC%EB%9D%BC%EC%A7%84%EB%8B%A4%EB%8A%94%20%EC%95%88%EB%82%B4%EB%A5%BC%20%ED%99%95%EC%9D%B8%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4.%0D%0A%EC%9C%84%20%EB%82%B4%EC%9A%A9%EC%9D%84%20%EB%B3%B4%EB%82%B4%20%EC%A3%BC%EC%8B%9C%EB%A9%B4%20%EB%B3%B8%EC%9D%B8%20%ED%99%95%EC%9D%B8%20%EB%92%A4%207%EC%9D%BC%20%EC%9D%B4%EB%82%B4%EC%97%90%20%EC%B2%98%EB%A6%AC%ED%95%B4%20%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.">✉️ 메일로 탈퇴 요청하기</a>
+      <button class="btn btn-ghost" type="button" id="copyBtn" data-email="don13681368@gmail.com">📋 이메일 주소 복사</button>
+    </div>
+    <p class="status" id="copyStatus" role="status" aria-live="polite"></p>
+
+    <p class="sub" style="margin-top:6px">메일에는 <b>가입에 사용한 카카오 계정(이메일 또는 닉네임)</b>을 적어 주세요. 본인 확인 뒤 처리해 드립니다. 메일 앱이 열리지 않으면 위 이메일 주소로 직접 보내 주세요.</p>
+  </section>
+
+  <section class="card" aria-labelledby="s3">
+    <h2 id="s3"><span class="no">3</span>삭제되는 데이터</h2>
+    <p class="sub">탈퇴가 처리되면 아래 정보가 삭제됩니다.</p>
+    <ul class="list del">
+      <li><b>카카오 로그인 정보</b> — 카카오 회원번호(식별자), 닉네임, (동의한 경우) 이메일 주소</li>
+      <li><b>꿀 잔액과 적립·사용 내역</b> — 출석 기록, 매일 뽑기 참여 기록, 친구 초대 기록</li>
+      <li><b>영수증 엑스레이 기록</b> — 제출한 영수증 사진과 영수증 내용(가게명·날짜·업종·품목·금액)</li>
+      <li><b>사진 증명 제보 기록</b> — 제출한 사진과 제보 내용</li>
+      <li><b>동네 설정</b> — 직접 고른 시·도·시·군·구</li>
+      <li><b>교환 신청 내역</b> — 아래 4번의 법령 보존 기록을 뺀 나머지</li>
+      <li><b>앱 이용 기록</b>과 접속 로그</li>
+    </ul>
+    <p class="note">삭제된 정보는 되돌릴 수 없습니다.</p>
+  </section>
+
+  <section class="card" aria-labelledby="s4">
+    <h2 id="s4"><span class="no">4</span>탈퇴 후에도 남는 정보</h2>
+    <p class="sub">아래 정보는 법령에 따라 보관하거나, 개인을 알아볼 수 없는 형태로만 남습니다. 마케팅이나 개인을 알아보는 데에는 쓰지 않습니다.</p>
+    <table class="keep">
+      <caption>남는 정보와 보관 기간</caption>
+      <thead>
+        <tr><th scope="col">남는 정보</th><th scope="col">기간</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>법령에 따른 보존 기록<br><span class="muted">전자상거래법: 계약·청약철회 기록 5년, 대금결제·재화 공급 기록 5년, 소비자 불만·분쟁처리 기록 3년 (다른 정보와 분리 보관)</span></td><td>3~5년</td></tr>
+        <tr><td>부정 이용 방지 기록<br><span class="muted">중복·부정 제출 시도 확인 기록</span></td><td>탈퇴 후 1년</td></tr>
+      </tbody>
+    </table>
+    <div class="stats">
+      <p class="stats-t">익명 통계는 따로 보관됩니다</p>
+      <p>탈퇴 전에 <b>익명 통계 활용에 선택 동의</b>하셨다면, 영수증에서 뽑은 값(연월·시·군·구·연령대·성별·업종·품목·가격)은 회원 정보와 분리되어 <b>특정 개인을 알아볼 수 없는 묶음 통계</b>로 남습니다. 이 통계는 최소 10~30건 이상을 묶어서만 쓰며, 개별 영수증이나 사진은 남지 않습니다. 동의하지 않으셨다면 통계에 쓰이지 않습니다.</p>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="s5">
+    <h2 id="s5"><span class="no">5</span>처리 기한</h2>
+    <div class="deadline">
+      <div class="big" aria-hidden="true"><strong>7</strong><span>일 이내</span></div>
+      <p><b>요청을 받은 날부터 7일 이내</b>에 계정과 데이터를 삭제하고, 처리 결과를 요청하신 이메일로 알려 드립니다. 본인 확인이 오래 걸리는 경우에는 그 사정을 먼저 알려 드립니다.</p>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="s6">
+    <h2 id="s6"><span class="no">6</span>문의</h2>
+    <p class="sub">계정 삭제에 대해 궁금한 점이 있으면 아래로 연락해 주세요.</p>
+    <ul class="list">
+      <li><b>운영자</b> — 허진범 (짠순이놀이터)</li>
+      <li><b>이메일</b> — <a href="mailto:don13681368@gmail.com">don13681368@gmail.com</a></li>
+      <li><b>개인정보처리방침</b> — <a href="privacy.html">짠순이놀이터 개인정보처리방침 보기</a></li>
+      <li><b>이용약관</b> — <a href="terms.html">짠순이놀이터 이용약관 보기</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <dl>
+      <dt>서비스</dt><dd>짠순이놀이터 (Android 앱, 패키지 이름 com.zzansuni.playground)</dd>
+      <dt>운영자</dt><dd>허진범</dd>
+      <dt>최종 수정일</dt><dd>2027년 1월 2일</dd>
+      <dt>시행일</dt><dd>2027년 1월 10일</dd>
+    </dl>
+    <p>이 페이지는 짠순이놀이터 계정 삭제 요청을 위한 안내 페이지입니다. 이메일로 요청하시면 7일 이내에 처리해 드립니다.</p>
+  </footer>
+
+</main>
+
+<script>
+(function(){
+  var btn = document.getElementById('copyBtn');
+  var status = document.getElementById('copyStatus');
+  if(!btn) return;
+  function show(msg){ status.textContent = msg; }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.left = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  btn.addEventListener('click', function(){
+    var email = btn.getAttribute('data-email') || 'don13681368@gmail.com';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(function(){
+        show('이메일 주소를 복사했어요: ' + email);
+      }, function(){
+        show(fallbackCopy(email) ? ('이메일 주소를 복사했어요: ' + email) : ('직접 복사해 주세요: ' + email));
+      });
+    } else {
+      show(fallbackCopy(email) ? ('이메일 주소를 복사했어요: ' + email) : ('직접 복사해 주세요: ' + email));
+    }
+  });
+})();
+</script>
+</body>
+</html>

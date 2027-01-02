@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>짠순이놀이터 이용약관 (v2)</title>
+<meta name="description" content="짠순이놀이터 이용약관 v2. 운영자 허진범. 공고일 2027년 1월 2일, 시행일 2027년 1월 10일.">
+<meta name="theme-color" content="#b3244c">
+<meta name="robots" content="index,follow">
+<style>
+  :root{
+    --pink:#b3244c;
+    --pink-soft:#fbe9ee;
+    --pink-line:#f0c9d5;
+    --gold:#8a5a00;
+    --gold-soft:#fff6dc;
+    --ink:#2a1e22;
+    --ink-2:#4d3d43;
+    --muted:#705d63;
+    --bg:#fff8f4;
+    --card:#ffffff;
+    --line:#efdfe4;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px; line-height:1.7; letter-spacing:-.01em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  a{color:var(--pink); text-underline-offset:2px}
+  .wrap{max-width:760px; margin:0 auto; padding:0 18px 48px}
+  .topbar{background:linear-gradient(135deg,#b3244c 0%,#7d1a37 100%); color:#fff; padding:24px 18px 28px}
+  .topbar-inner{max-width:724px; margin:0 auto}
+  .brand{display:inline-flex; align-items:center; gap:8px; font-weight:800; font-size:15px; letter-spacing:.01em; opacity:.95}
+  .brand .dot{width:10px; height:10px; border-radius:50%; background:#ffd54a; display:inline-block}
+  .nav{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .nav a{
+    display:inline-block; padding:6px 12px; border-radius:999px; font-size:13.5px; font-weight:700;
+    color:#fff; text-decoration:none; background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.30); line-height:1.35;
+  }
+  .nav a:hover{background:rgba(255,255,255,.22)}
+  .nav a[aria-current="page"]{background:#fff; color:var(--pink); border-color:#fff}
+  .nav a:focus-visible, a:focus-visible{outline:3px solid #ffbf47; outline-offset:2px}
+  h1{margin:16px 0 6px; font-size:27px; line-height:1.32; font-weight:800; letter-spacing:-.02em}
+  .chiprow{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+  .chip{background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.32); color:#fff; font-size:13px; font-weight:700; padding:5px 11px; border-radius:999px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px 20px; margin-top:16px; box-shadow:0 1px 0 rgba(42,30,34,.03)}
+  .card.first{margin-top:22px}
+  h2{display:flex; align-items:flex-start; gap:10px; margin:0 0 12px; font-size:19.5px; line-height:1.4; font-weight:800; letter-spacing:-.02em}
+  h2 .no{flex:0 0 auto; min-width:28px; height:28px; padding:0 6px; border-radius:9px; background:var(--pink); color:#fff; font-size:15px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; margin-top:1px}
+  h2 .art{flex:0 0 auto; padding:2px 10px; border-radius:9px; background:var(--pink-soft); color:var(--pink); border:1px solid var(--pink-line); font-size:15px; font-weight:800; white-space:nowrap; margin-top:1px}
+  h3{margin:18px 0 8px; font-size:16.5px; line-height:1.45; font-weight:800; color:var(--pink); letter-spacing:-.01em}
+  h3:first-child{margin-top:0}
+  p{margin:0 0 10px}
+  p:last-child{margin-bottom:0}
+  .sub{color:var(--ink-2); font-size:15px}
+  .muted{color:var(--muted); font-size:13.5px}
+  strong{font-weight:800; color:var(--ink)}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace; font-size:.92em; background:#faf2f4; border:1px solid #f0dfe4; border-radius:6px; padding:1px 5px; word-break:break-all}
+  .tagline{display:flex; align-items:flex-start; gap:8px; margin:16px 0 8px; font-weight:800; color:var(--ink); font-size:15.5px}
+  .tag{flex:0 0 auto; display:inline-block; border-radius:999px; padding:1px 8px; font-size:13px; font-weight:800; white-space:nowrap; line-height:1.55}
+  .tag.req{background:var(--pink-soft); color:var(--pink); border:1px solid var(--pink-line)}
+  .tag.opt{background:var(--gold-soft); color:var(--gold); border:1px solid #eed48a}
+  ul.list{list-style:none; margin:6px 0 12px; padding:0}
+  ul.list:last-child{margin-bottom:0}
+  ul.list > li{position:relative; padding:7px 0 7px 20px; border-bottom:1px solid #f6eef0; font-size:15px; color:var(--ink-2); line-height:1.65}
+  ul.list > li:last-child{border-bottom:0}
+  ul.list > li::before{content:""; position:absolute; left:4px; top:16px; width:6px; height:6px; border-radius:50%; background:var(--pink)}
+  ul.list > li b, ul.list > li strong{color:var(--ink)}
+  ul.sublist{list-style:none; margin:6px 0 2px; padding:0}
+  ul.sublist li{position:relative; padding:2px 0 2px 14px; font-size:14.5px; color:var(--ink-2)}
+  ol.clause{margin:0 0 12px; padding:0 0 0 30px; counter-reset:clause}
+  ol.clause:last-child{margin-bottom:0}
+  ol.clause > li{padding:5px 0 5px 2px; font-size:15.3px; color:var(--ink-2); line-height:1.7}
+  ol.clause > li::marker{font-weight:800; color:var(--pink); font-size:15px}
+  ol.clause ul.sublist{margin-top:6px}
+  ol.clause ul.sublist li{padding-left:16px}
+  ol.clause ul.sublist li::before{content:""; position:absolute; left:2px; top:11px; width:5px; height:5px; border-radius:50%; background:var(--pink-line)}
+  .disclaimer{margin-top:18px; padding:12px 14px; background:#faf5f6; border-radius:12px; font-size:13.5px; color:var(--muted); line-height:1.7}
+  .docmeta{margin:0; padding:0; list-style:none}
+  footer{margin-top:26px; padding-top:18px; border-top:1px solid var(--line); font-size:13.5px; color:var(--muted); line-height:1.8}
+  footer dl{display:grid; grid-template-columns:auto 1fr; gap:2px 10px; margin:0 0 8px}
+  footer dt{font-weight:800; color:var(--ink-2)}
+  footer dd{margin:0}
+  footer nav{display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:8px; font-size:13px}
+  @media (min-width:560px){
+    h1{font-size:31px}
+    .card{padding:26px 26px}
+  }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <span class="brand"><span class="dot" aria-hidden="true"></span>짠순이놀이터</span>
+    <nav class="nav" aria-label="법무 문서">
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html" aria-current="page">이용약관</a>
+      <a href="delete-account.html">계정 삭제 요청</a>
+    </nav>
+    <h1>짠순이놀이터 이용약관 (v2)</h1>
+    <div class="chiprow" aria-label="문서 정보">
+      <span class="chip">공고일: 2027년 1월 2일</span>
+      <span class="chip">시행일: 2027년 1월 10일</span>
+      <span class="chip">운영자: 허진범</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card first">
+    <h2><span class="art">제1조</span><span>(목적)</span></h2>
+    <p>이 약관은 짠순이놀이터 운영자 허진범(이하 "운영자")이 제공하는 짠순이놀이터 앱과 이에 딸린 서비스(이하 "서비스")를 이용하는 조건과 절차, 운영자와 이용자의 권리·의무를 정합니다.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제2조</span><span>(용어의 뜻)</span></h2>
+    <ol class="clause">
+    <li>"짠순이놀이터"란 운영자가 제공하는 앱(패키지 이름 <code>com.zzansuni.playground</code>)과 이에 딸린 웹페이지를 말합니다.</li>
+    <li>"회원"이란 카카오 로그인으로 가입해 서비스를 이용하는 사람을 말합니다.</li>
+    <li>"꿀"이란 앱 안에서 적립하고 교환할 수 있는 보상 단위를 말합니다. 1꿀 = 1원은 교환 기준이며, 법정 화폐가 아니므로 현금으로 출금하거나 환급하지 않습니다.</li>
+    <li>"영수증 엑스레이"란 영수증·주문 내역 사진을 올려 확인받고 꿀을 받는 기능을 말합니다.</li>
+    <li>"사진 증명 제보"란 할인·전단·가격표·매장 이벤트 사진을 올려 확인받고 꿀을 받는 기능을 말합니다.</li>
+    <li>"교환소"란 꿀을 상품권(기프티콘) 등으로 바꾸는 곳을 말합니다.</li>
+    <li>"경유 쇼핑"이란 앱 안의 제휴 링크를 눌러 다른 쇼핑몰로 이동해 결제하는 것을 말합니다.</li>
+    <li>"묶음 통계"란 특정 개인을 알아볼 수 없게 여러 건을 묶어 만든 통계를 말합니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제3조</span><span>(약관의 효력과 변경)</span></h2>
+    <ol class="clause">
+    <li>이 약관은 앱 안과 운영자의 공개 페이지에 게시해 알리며, 게시한 때부터 효력이 생깁니다.</li>
+    <li>운영자는 필요하면 약관을 바꿀 수 있습니다. 바꿀 때에는 시행 7일 전(이용자에게 중요한 변경은 30일 전)부터 앱 안 공지로 알립니다.</li>
+    <li>바뀐 약관에 동의할 수 없으면 서비스 이용을 그만두고 회원 탈퇴를 할 수 있습니다. 시행일 이후에도 서비스를 계속 이용하면 바뀐 약관에 동의한 것으로 봅니다.</li>
+    <li>이 약관에서 정하지 않은 사항은 개인정보처리방침과 관련 법령에 따릅니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제4조</span><span>(회원 가입과 로그인)</span></h2>
+    <ol class="clause">
+    <li>회원 가입은 카카오 로그인으로만 할 수 있습니다(1.0 기준). 만 14세 이상만 가입할 수 있습니다.</li>
+    <li>가입할 때 웰컴비(가입 축하 꿀)는 드리지 않습니다.</li>
+    <li>타인의 카카오 계정을 빌리거나, 여러 카카오 계정으로 중복 가입하거나, 허위 정보를 넣는 것은 할 수 없습니다.</li>
+    <li>회원은 자기 계정으로 일어난 일에 책임지며, 계정을 다른 사람에게 빌려주거나 넘길 수 없습니다.</li>
+    <li>회원은 언제든지 앱 안 [내정보] → [회원 탈퇴] 또는 운영자 이메일(<a href="mailto:don13681368@gmail.com">don13681368@gmail.com</a>)로 탈퇴를 요청할 수 있습니다. 탈퇴 처리는 접수일부터 7일 이내에 하며, 탈퇴 시 남은 꿀은 함께 소멸합니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제5조</span><span>(꿀의 성격과 3대 약속)</span></h2>
+    <ol class="clause">
+    <li>꿀은 앱 안에서 적립하고 교환소에서 상품권 등으로 바꿀 수 있는 보상입니다. 현금 출금·환급·양도·매매는 할 수 없습니다.</li>
+    <li>운영자는 아래 3가지를 약속합니다.
+    <ul class="sublist">
+      <li>① <strong>소멸 없음</strong> — 1꿀 = 1원, 유효기간이 없습니다. 모아 둔 꿀은 그대로 남습니다.</li>
+      <li>② <strong>명백한 중복·허위만 회수</strong> — 가족 영수증은 OK입니다. 같은 영수증을 두 번 올리거나 허위 제보를 하는 등 명백한 경우만 회수합니다.</li>
+      <li>③ <strong>사유 선고지 · 이의제기 1회</strong> — 회수하기 전에 사유를 먼저 알리고, 앱 안에서 1회 이의를 제기할 수 있게 합니다.</li>
+    </ul>
+    </li>
+    <li>다만 회원이 직접 탈퇴하면 남은 꿀은 함께 사라지며 되돌릴 수 없습니다. 탈퇴 전에 미리 안내합니다.</li>
+    <li>운영자는 제5조 제2항의 약속을 지키는 범위에서 꿀 제도를 운영합니다. 꿀 제도(적립 수단, 한도, 교환 상품 등)를 바꿀 때에는 시행 7일 전부터 앱 안에 알리며, 이용자에게 불리한 변경은 30일 전에 알립니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제6조</span><span>(꿀을 받는 방법과 하루 한도)</span></h2>
+    <ol class="clause">
+    <li><strong>출석 체크</strong>: 하루 1회, +5꿀. 광고는 없습니다.</li>
+    <li><strong>사진 증명 제보</strong>: 하루 1회, +5꿀. 확인 후 지급합니다. 사진으로 증명할 수 있는 할인·전단·가격표·매장 이벤트만 받습니다. 같은 사진(해시)이나 같은 내용(가게·품목·기간)을 다시 올리면 받을 수 없습니다. 사진 속 얼굴·차량 번호·주소·전화번호는 가리고 올려 주세요. 원본 사진은 7~30일 안에 파기합니다.</li>
+    <li><strong>매일 뽑기</strong>: 하루 1회 참여하며, 결과는 서버에서 무작위로 뽑습니다. 6칸 구성은 꽝 0꿀 20%, 1꿀 25%, 3꿀 25%, 5꿀 16%, 10꿀 10%, 50꿀 4%입니다.</li>
+    <li><strong>영수증 엑스레이</strong>: 하루 2장, 장당 +5꿀. 광고를 보고 장수를 늘리는 방식은 운영하지 않습니다.</li>
+    <li><strong>친구 초대</strong>: 초대한 사람(추천인)에게만 300꿀을 드립니다(친구는 받지 않음). 친구가 영수증 5장 이상을 등록하면 지급하며, 회원당 한 달에 최대 5회입니다.</li>
+    <li>위 한도는 서버에서 확인합니다. 하루 한도를 넘거나 이미 받은 보상은 다시 지급하지 않습니다.</li>
+    <li>적립 수단과 한도는 운영 상황에 따라 바꿀 수 있으며, 바꿀 때에는 제5조 제4항에 따라 미리 알립니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제7조</span><span>(영수증 엑스레이 — 되는 영수증과 접수 기준)</span></h2>
+    <ol class="clause">
+    <li>아래 7가지 업종의 영수증만 받습니다. 이 7가지에 없는 업종은 받지 않습니다. 종이 영수증, 전자 영수증, 주문 내역 캡처 모두 됩니다.
+    <ul class="sublist">
+      <li>① 오프라인 식당 (음식명)</li>
+      <li>② 카페·빵집 (메뉴명)</li>
+      <li>③ 배달앱 (음식 종류)</li>
+      <li>④ 온라인 쇼핑 — 쿠팡·컬리·네이버쇼핑 등 (구매 물품별)</li>
+      <li>⑤ 동네 마트 (구매 물품)</li>
+      <li>⑥ 다이소</li>
+      <li>⑦ 편의점 (구매 물품)</li>
+    </ul>
+    </li>
+    <li>접수 기준은 아래와 같습니다.
+    <ul class="sublist">
+      <li>최근 7일 안에 결제한 영수증</li>
+      <li>가게명·날짜·품목·최종 금액이 선명하게 보이는 사진</li>
+      <li>배달앱·온라인 쇼핑 주문 내역은 1건당 사진 1~2장 묶음 허용</li>
+      <li>시·군·구가 반드시 있어야 합니다. 캡처에 없거나 가렸으면 등록할 때 시·군·구를 1칸 직접 골라 주세요.</li>
+      <li>가족 영수증도 됩니다. 다만 같은 영수증을 두 번 받을 수는 없습니다.</li>
+      <li>상세 주소(도로명·동·호수), 전화번호, 현관 비밀번호, 카드번호는 가리고 올려 주세요.</li>
+    </ul>
+    </li>
+    <li>아래는 받지 않습니다.
+    <ul class="sublist">
+      <li>이미 받은 영수증, 다른 계정에서 올린 같은 영수증</li>
+      <li>품목·금액이 없는 단순 카드 전표, 계좌이체·송금 내역, 교통카드 충전, 택배 내역</li>
+      <li>7일이 지난 영수증, 해외 결제, 흐릿한 사진</li>
+      <li>주소·전화번호·현관 비밀번호 같은 개인정보를 가리지 않은 사진</li>
+      <li>조작·합성이 의심되는 사진</li>
+    </ul>
+    </li>
+    <li>중복·부정 접수를 막기 위해 아래를 확인합니다.
+    <ul class="sublist">
+      <li>가게명 + 날짜 + 금액이 같은 영수증 중복 차단</li>
+      <li>하루 최대 2장</li>
+      <li>같은 가게 영수증은 하루 2장까지</li>
+      <li>같은 사진의 지문(해시) 차단, 같은 내용(가게·품목·기간) 재등록 차단</li>
+    </ul>
+    </li>
+    <li>운영자는 확인에 필요한 최소한의 기간 동안만 원본 사진을 보관하며, 접수일부터 7~30일 안에 자동으로 파기합니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제8조</span><span>(반려와 이의제기)</span></h2>
+    <ol class="clause">
+    <li>영수증·제보가 기준에 맞지 않으면 반려할 수 있습니다. 반려할 때에는 사유를 1줄로 먼저 알립니다.</li>
+    <li>이용자는 반려 결과를 받은 뒤 앱 안에서 1회 이의를 제기할 수 있습니다. 운영자는 이의를 검토해 결과를 알립니다.</li>
+    <li>고의로 반복해서 위반한 경우가 아니라면 이미 받은 꿀을 몰수하지 않습니다.</li>
+    <li>꿀을 회수해야 할 때에는 제5조 제2항③에 따라 사유를 먼저 알리고 이의제기 기회를 드립니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제9조</span><span>(꿀 교환)</span></h2>
+    <ol class="clause">
+    <li>꿀은 교환소에서 상품권(기프티콘) 등으로 바꿀 수 있습니다. 500원·1,000원권 같은 소액 교환권을 먼저 안내합니다.</li>
+    <li>교환을 신청하면 부정 적립 여부를 확인한 뒤 순서대로 발급합니다. 확인과 발급에는 영업일 기준으로 시간이 걸릴 수 있습니다.</li>
+    <li>교환을 신청한 상품권은 발급 후 취소·환불이 되지 않습니다. 유효기간과 사용처는 발급된 상품권의 조건을 따릅니다.</li>
+    <li>부정한 방법으로 모은 꿀이나 확인이 끝나지 않은 꿀은 교환이 보류되거나 거절될 수 있습니다.</li>
+    <li>법령에 따라 세금을 떼야 하는 경우에는 관련 법령에 따라 처리합니다.</li>
+    <li>상품권 발급 업체의 사정으로 같은 상품권을 드릴 수 없으면, 같은 값어치의 다른 상품권이나 꿀로 돌려드립니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제10조</span><span>(하면 안 되는 일과 제재)</span></h2>
+    <ol class="clause">
+    <li>이용자는 아래 일을 할 수 없습니다.
+    <ul class="sublist">
+      <li>여러 카카오 계정으로 중복 가입하거나 다른 사람의 계정·영수증을 빌려 쓰는 일</li>
+      <li>허위 영수증·제보, 같은 사진·같은 내용을 반복 등록하는 일</li>
+      <li>매크로·자동화 프로그램 사용, 서버 조작, 앱의 취약점을 악용하는 일</li>
+      <li>광고 노출·클릭을 부정하게 조작하는 일, 제휴 링크로 자기 실적을 만드는 일</li>
+      <li>다른 사람의 얼굴·주소·전화번호 같은 개인정보를 가리지 않고 올리는 일</li>
+      <li>앱·서버·다른 이용자의 이용을 방해하는 일</li>
+    </ul>
+    </li>
+    <li>위 일을 하면 운영자는 지급 보류, 꿀 회수, 교환 거절, 이용 제한·탈퇴 조치를 할 수 있습니다. 다만 제5조의 3대 약속(사유 선고지·이의제기 1회·명백한 경우만 회수)에 따라 처리합니다.</li>
+    <li>운영자는 제재의 근거와 사유를 알리며, 이용자는 1회 이의를 제기할 수 있습니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제11조</span><span>(제휴·광고 안내)</span></h2>
+    <ol class="clause">
+    <li>앱에는 쇼핑몰로 이동하는 제휴 링크가 있습니다. 운영자는 제휴 링크를 통해 구매·가입이 이뤄지면 그 쇼핑몰(제휴 네트워크)로부터 일정액의 수수료를 받습니다.</li>
+    <li><strong>쿠팡 파트너스</strong>: 이 포스팅/링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 쿠팡 파트너스 링크로 구매해도 약관상 이용자에게 드리는 꿀은 0꿀입니다.</li>
+    <li><strong>그 밖의 제휴 쇼핑몰</strong>: 결제가 확인되고 제휴 수수료 정산이 확정된 뒤, 확정된 수수료의 정해진 비율(현재 50%)에 해당하는 꿀을 드립니다(정산 확정까지 30~60일 걸릴 수 있음). 다른 몰의 쿠폰·상품권·PG 경유 결제, 정기배송, 취소·반품된 건은 0꿀입니다. 제휴 연동이 준비되지 않은 몰은 '준비 중'으로 표시하며, 보상을 드리지 않는 몰은 '보상 0꿀'으로 표시합니다.</li>
+    <li>제휴 링크를 거쳐도 상품 가격은 같습니다. 결제·배송·환불은 해당 쇼핑몰의 약관을 따릅니다.</li>
+    <li>앱의 광고는 Google AdMob으로 게재합니다. 광고는 오프닝·보상형·배너 형태이며, 한 번에 최대 30초이고 관심사 기반의 고관여 광고는 나오지 않습니다. 운영자는 광고를 본 대가로 꿀이나 현금·상품권을 직접 드리지 않습니다.</li>
+    <li>우리 동네 사장님 광고·입점은 '광고' 표시를 붙여 안내합니다.</li>
+    <li>제휴·광고 안내 문구는 관련 법령(표시·광고의 공정화에 관한 법률 등)에 따라 눈에 잘 보이는 곳에 표시합니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제12조</span><span>(운영자의 책임 제한과 면책)</span></h2>
+    <ol class="clause">
+    <li>운영자는 천재지변, 통신 장애, 정전, 해킹 등 운영자가 막을 수 없는 사유로 서비스를 제공하지 못한 경우 책임을 지지 않습니다.</li>
+    <li>카카오 로그인, Supabase, Google AdMob, 제휴 쇼핑몰, 상품권 발급 업체 등 제3자의 서비스가 멈추거나 바뀌어 생긴 불편은 운영자가 막을 수 없는 한 책임을 지지 않습니다.</li>
+    <li>쇼핑몰에서 구매한 상품의 품질·배송·환불과 쇼핑몰·경품 행사·가격 정보의 내용은 각 업체와 행사의 책임입니다. 경품 마감 시각과 응모 조건은 각 이벤트 원문에서 확인해 주세요. 운영자는 정보를 정리해 보여 줄 뿐이며, 최종 결제·응모는 이용자가 원문에서 확인하고 결정합니다.</li>
+    <li>앱 안의 할인·단가·경품 정보는 참고용입니다. 실제 가격과 조건은 결제 전에 해당 쇼핑몰·매장에서 확인해 주세요. 운영자는 고의 또는 중대한 과실이 없는 한 앱 정보를 믿고 한 결정으로 생긴 손해에 책임을 지지 않습니다.</li>
+    <li>제휴사가 승인하지 않았거나 취소·반품된 건에는 예정된 꿀을 드리지 않습니다.</li>
+    <li>이용자가 이 약관을 어기거나 자기 기기를 잘못 관리해 생긴 손해는 이용자가 책임집니다.</li>
+    <li>운영자는 무료로 제공하는 서비스에서 생긴 손해에 대해 관련 법령이 정한 범위 안에서 책임을 집니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제13조</span><span>(서비스의 변경·중단·종료)</span></h2>
+    <ol class="clause">
+    <li>운영자는 서비스를 더 좋게 하기 위해 기능을 바꾸거나 더할 수 있습니다. 중요한 변경은 시행 7일 전(이용자에게 불리한 변경은 30일 전)부터 앱 안에 알립니다.</li>
+    <li>서비스를 잠시 멈추거나 끝내야 하면 그 사유와 기간을 미리 알립니다. 다만 긴급하거나 운영자가 막을 수 없는 경우에는 사후에 알릴 수 있습니다.</li>
+    <li>서비스를 끝내는 경우에는 최소 30일 전에 알리고, 남은 꿀을 교환할 수 있는 기간을 안내합니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제14조</span><span>(개인정보 보호)</span></h2>
+    <p>개인정보를 어떻게 모으고 쓰고 지우는지는 개인정보처리방침에서 정합니다. 개인정보처리방침은 이 약관과 함께 적용됩니다. 개인정보와 서비스 이용에 관한 문의는 운영자 이메일(<a href="mailto:don13681368@gmail.com">don13681368@gmail.com</a>)로 할 수 있습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">제15조</span><span>(준거법과 분쟁 해결)</span></h2>
+    <ol class="clause">
+    <li>이 약관은 대한민국 법에 따라 해석하고 적용합니다.</li>
+    <li>운영자와 이용자 사이에 다툼이 생기면 먼저 성실하게 서로 협의해 풉니다.</li>
+    <li>협의로 풀리지 않으면 민사소송법이 정한 관할 법원에 소를 제기할 수 있습니다.</li>
+</ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="art">부칙</span></h2>
+    <ul class="list">
+    <li>이 약관은 2027년 1월 10일부터 시행합니다.</li>
+    <li>시행일 전에 게시된 이전 약관은 이 약관으로 바뀝니다.</li>
+</ul>
+  </section>
+
+  <p class="disclaimer">※ 이 약관은 운영자가 직접 마련한 표준 약관 초안이며, 법률 자문을 대신하지 않습니다.</p>
+  <footer>
+    <dl>
+      <dt>운영자:</dt><dd>허진범</dd>
+      <dt>시행일:</dt><dd>2027년 1월 10일</dd>
+    </dl>
+    <nav aria-label="문서 바로가기"><a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · <a href="delete-account.html">계정 삭제 요청</a></nav>
+  </footer>
+
+</main>
+</body>
+</html>
